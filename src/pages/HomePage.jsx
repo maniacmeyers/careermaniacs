@@ -115,6 +115,12 @@ const HomePage = () => {
           <div className="offers-foot">
             <TextGradient className="app-announcement-text">Interview Maniac, the practice app, is in development. Clients get early access when it ships.</TextGradient>
             <p className="team-link">Coaching a whole floor? That is <a href="https://gtmmaniacs.com">GTM Maniacs</a>, the sister company that builds outbound systems and trains BDR and AE teams.</p>
+            {/* Animated product demo, served from public/interview-maniac-demo (source: InterviewManiac/artifacts/product-demo) */}
+            <div className="app-demo">
+              <div className="app-demo-frame">
+                <iframe src="/interview-maniac-demo/index.html" title="Interview Maniac product demo: a spoken answer fills the missing beat of an interview story, then a practice take gets one coaching note" loading="lazy" />
+              </div>
+            </div>
           </div>
         </div>
       </section>
