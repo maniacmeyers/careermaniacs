@@ -363,10 +363,10 @@
 /* Interview Maniac product demo: an iframe that keeps the demo's own shape.
    Under 640px wide the demo switches to its phone design, so the frame does too. */
 .app-demo { grid-column: 1 / -1; container-type: inline-size; width: 100%; max-width: 1000px; margin-top: 16px; }
-.app-demo-frame { aspect-ratio: 1000 / 620; }
+.app-demo-frame { aspect-ratio: 1000 / 720; }
 /* color-scheme: light matches the demo's own page. On this dark-scheme site the browser would paint the iframe white without it. */
 .app-demo-frame iframe { display: block; width: 100%; height: 100%; border: 0; color-scheme: light; }
-@container (max-width: 639.98px) { .app-demo-frame { aspect-ratio: 358 / 640; max-width: 420px; } }
+@container (max-width: 639.98px) { .app-demo-frame { aspect-ratio: 358 / 718; max-width: 420px; } }
 @media (max-width: 800px) { .offers-foot .team-link { order: 1; } }
 .team-link { color: var(--muted-foreground); margin-top: 32px; font-size: 15px; line-height: 1.7; }
 .offers-foot .team-link { margin-top: 0; }

@@ -118,7 +118,7 @@ const HomePage = () => {
             {/* Animated product demo, served from public/interview-maniac-demo (source: InterviewManiac/artifacts/product-demo) */}
             <div className="app-demo">
               <div className="app-demo-frame">
-                <iframe src="/interview-maniac-demo/index.html" title="Interview Maniac product demo: a spoken answer fills the missing beat of an interview story, then a practice take gets one coaching note" loading="lazy" />
+                <iframe src="/interview-maniac-demo/index.html" title="Interview Maniac product demo on a phone: answer a question out loud, get a three-beat story, practice it, see a pitch score with areas to improve, then beat it on a second take" loading="lazy" />
               </div>
             </div>
           </div>
